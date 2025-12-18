@@ -1,0 +1,22 @@
+<configuration>
+
+<input>
+	<net-file value="170051025.net.xml"/>
+	<route-files value="170051025.rou.xml"/>
+</input>
+
+<output>
+	<queue-output
+		value="E:\8th_Semester\CUBE\170051025\170051025queue.xml"/>
+	<summary-output
+		value="E:\8th_Semester\CUBE\170051025\170051025output.xml"/>
+	<emission-output
+		value= "E:\8th_Semester\CUBE\170051025\170051025emission.xml"/>
+</output>
+
+<time>
+	<begin value="0"/>
+	<end value="1000"/>
+</time>
+
+</configuration>
